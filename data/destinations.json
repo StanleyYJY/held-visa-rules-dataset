@@ -1,0 +1,1171 @@
+{
+  "version": 1,
+  "description": "Minimal extract of the destination master used by the validator and the unlock computation. id = destination key used in held-visa-rules.json; nameZh = Chinese display name; visaType = the entry-method label (Chinese) from which entry kinds are derived (see src/unlock.mjs, classifyEntryKinds). verifiedSources (only on destinations that appear in the table) = official sources already verified on the destination record: url, title, sourceClass and checkedAt are the match keys for row sources; scope is the one-line summary of what was verified on that page, which the number and category rules check against. No other destination text is included. The full dataset has 208 destinations; this extract contains the destinations needed for the computation.",
+  "documents": [
+    {
+      "id": "Albania",
+      "nameZh": "阿尔巴尼亚",
+      "visaType": "免签"
+    },
+    {
+      "id": "Algeria",
+      "nameZh": "阿尔及利亚",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Afghanistan",
+      "nameZh": "阿富汗",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Argentina",
+      "nameZh": "阿根廷",
+      "visaType": "贴纸签；符合条件的有效美签可免签短期入境",
+      "verifiedSources": [
+        {
+          "url": "https://echin.cancilleria.gob.ar/es/visas-y-exenciones",
+          "title": "Visas y exenciones (2026-03-16)",
+          "sourceClass": "official-embassy",
+          "checkedAt": "2026-11-08",
+          "scope": "免签不要求事先用该美签入境过美国。；免签生效后，针对旅客的电子旅行许可（AVE）已暂停办理，没有美签/绿卡者只能申请领事签证。；所有外国人入境阿根廷须持覆盖全部停留期的有效医疗保险（第366/2025号紧急法令）。"
+        },
+        {
+          "url": "https://cshan.cancilleria.gob.ar/es/ingreso-sin-visa-argentina-ni-ave-para-ciudadanos-chinos-por-turismo-y-negocios-con-visa-de-0",
+          "title": "Ingreso sin visa argentina ni AVE para ciudadanos chinos por turismo y negocios con visa de Estados Unidos (unknown (Res. 316/2025))",
+          "sourceClass": "official-embassy",
+          "checkedAt": "2026-11-08",
+          "scope": "普通护照旅游须办阿根廷领事签证；持有效美国 B1/B2、B2、J、B1、O、P、E、H-1B 签证或美国绿卡者可免阿根廷签证和 AVE，以旅游/商务入境最长30天，可经移民局评估延期一次（同等期限）；自2025年7月22日起生效，无官方截止日期。；免签入境者不得在阿根廷境内申请变更移民类别。"
+        },
+        {
+          "url": "https://cshan.cancilleria.gob.ar/es/content/visado-de-turismo-individual-por-10-a%C3%B1os-con-m%C3%BAltiple-entrada",
+          "title": "04.- Visado de turismo individual (2026-09-11)",
+          "sourceClass": "official-embassy",
+          "checkedAt": "2026-11-08",
+          "scope": "个人旅游签证领事费 USD 150，按当月汇率以人民币支付（支付宝、国内借记卡、转账或存款）；美签/绿卡免签入境无签证费。；普通护照可获10年多次入境旅游签证，每次最长停留90天。"
+        },
+        {
+          "url": "https://cshan.cancilleria.gob.ar/es/01-consideraciones-generales-sobre-el-proceso-de-solicitud-de-visa",
+          "title": "01.- Consideraciones generales sobre el proceso de solicitud de visa (2026-09-11)",
+          "sourceClass": "official-embassy",
+          "checkedAt": "2026-11-08",
+          "scope": "申请领事签证须本人到窗口递交、不接受代办，领事面谈为法定必经程序，没有例外。"
+        },
+        {
+          "url": "https://chong.cancilleria.gob.ar/en/entry-argentina-peoples-republic-china-passport-tourism-or-business-without-visa",
+          "title": "Entry to Argentina with a PRC passport for tourism or business without a visa (unknown)",
+          "sourceClass": "official-embassy",
+          "checkedAt": "2026-11-08",
+          "scope": "申根签证不在免签名单内，免签仅限所列美国签证类别或美国绿卡。"
+        }
+      ]
+    },
+    {
+      "id": "UAE",
+      "nameZh": "阿联酋（阿布扎比、迪拜、沙迦、哈伊马角、阿治曼、富查伊拉、乌姆盖万）",
+      "visaType": "免签"
+    },
+    {
+      "id": "Oman",
+      "nameZh": "阿曼",
+      "visaType": "免签"
+    },
+    {
+      "id": "Azerbaijan",
+      "nameZh": "阿塞拜疆",
+      "visaType": "免签"
+    },
+    {
+      "id": "Egypt",
+      "nameZh": "埃及",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Ethiopia",
+      "nameZh": "埃塞俄比亚",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Ireland",
+      "nameZh": "爱尔兰",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Estonia",
+      "nameZh": "爱沙尼亚",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Andorra",
+      "nameZh": "安道尔",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Angola",
+      "nameZh": "安哥拉",
+      "visaType": "免签"
+    },
+    {
+      "id": "Antigua and Barbuda",
+      "nameZh": "安提瓜和巴布达",
+      "visaType": "免签"
+    },
+    {
+      "id": "Austria",
+      "nameZh": "奥地利",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Australia",
+      "nameZh": "澳大利亚",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Barbados",
+      "nameZh": "巴巴多斯",
+      "visaType": "免签"
+    },
+    {
+      "id": "Papua New Guinea",
+      "nameZh": "巴布亚新几内亚",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Bahamas",
+      "nameZh": "巴哈马",
+      "visaType": "免签"
+    },
+    {
+      "id": "Pakistan",
+      "nameZh": "巴基斯坦",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Paraguay",
+      "nameZh": "巴拉圭",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Palestine",
+      "nameZh": "巴勒斯坦",
+      "visaType": "凭以色列入境许可"
+    },
+    {
+      "id": "Bahrain",
+      "nameZh": "巴林",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Panama",
+      "nameZh": "巴拿马",
+      "visaType": "贴纸签/有条件免签",
+      "verifiedSources": [
+        {
+          "url": "https://visas.migracion.gob.pa/SIVA/verif_citas_beijing_es/",
+          "title": "Panama official visa information",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-07-23",
+          "scope": "核对巴拿马驻华使馆贴纸签预约路径；当前页面未充分证明第三国签证豁免细则，相关旧事实仍须在出行前另行复核。"
+        }
+      ]
+    },
+    {
+      "id": "Brazil",
+      "nameZh": "巴西",
+      "visaType": "免签"
+    },
+    {
+      "id": "Belarus",
+      "nameZh": "白俄罗斯",
+      "visaType": "免签"
+    },
+    {
+      "id": "Bulgaria",
+      "nameZh": "保加利亚",
+      "visaType": "申根签"
+    },
+    {
+      "id": "North Macedonia",
+      "nameZh": "北马其顿",
+      "visaType": "贴纸签；符合条件的有效申根等签证可免签短期入境",
+      "verifiedSources": [
+        {
+          "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm",
+          "title": "Visa requirements for entering the Republic of North Macedonia - Visa requirements for entering the MK - Consular Services - Ministry of foreign affairs and foreign trade - Republic of North Macedonia",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-11-22",
+          "scope": "北马其顿外交与对外贸易部入境签证说明页原文：「Third-country nationals with temporary residence in an EU Member State or a country signatory of the Schengen Agreement may stay no longer than 15 (fifteen) days upon every entry […] as long as the total length of stay does not exceed 90 days in any 180-day period.」（持永久居留者为同一句）「Third-country nationals with multiple-entry Schengen visa (type C) valid for at least 5 (five) days beyond the intended stay […] may stay no longer than 15 (fifteen) days upon every entry ... as long as the total length of stay does not exceed 90 days in any 180-day period.」「The Decision on the temporary abolition of short-term stay visas (visa C) ... for foreign citizens […] who hold a valid multiple-entry British, American or Canadian visa, inserted in the passport, whereby the length of their stay ... should be up to 15 days, and the validity […] should be 5 days longer than the planned stay ...」「The Decision is of a temporary character and is valid from 1 January 2026 to 31 December 2026」；持欧盟成员国或申根协定国临时居留或永久居留的旅客，每次入境最多停留15天，任意180天内累计不超过90天。；持多次入境申根签证（C类）、且有效期比计划在北马其顿的停留至少多5天的旅客，每次入境最多停留15天，任意180天内累计不超过90天。；持贴在护照上的有效多次入境英国、美国或加拿大签证的旅客，可免办短期签证（C类），停留最多15天；该签证有效期须比计划停留期长5天。；这项免签决定是临时措施，有效期为2026年1月1日至2026年12月31日。"
+        }
+      ]
+    },
+    {
+      "id": "Benin",
+      "nameZh": "贝宁",
+      "visaType": "免签"
+    },
+    {
+      "id": "Belgium",
+      "nameZh": "比利时",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Iceland",
+      "nameZh": "冰岛",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Bosnia and Herzegovina",
+      "nameZh": "波黑",
+      "visaType": "免签"
+    },
+    {
+      "id": "Poland",
+      "nameZh": "波兰",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Bolivia",
+      "nameZh": "玻利维亚",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Belize",
+      "nameZh": "伯利兹",
+      "visaType": "贴纸签/有条件免签",
+      "verifiedSources": [
+        {
+          "url": "https://immigration.gov.bz/visa/visa-who-qualify/",
+          "title": "Visa Who Qualify – Belize",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-07-23",
+          "scope": "核对有效多次美国签证/美国永久居留、申根签证或加拿大签证/永久居留的30天入境签证豁免及一般签证路径。"
+        }
+      ]
+    },
+    {
+      "id": "Botswana",
+      "nameZh": "博茨瓦纳",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Bhutan",
+      "nameZh": "不丹",
+      "visaType": "电子签或入境许可"
+    },
+    {
+      "id": "Burkina Faso",
+      "nameZh": "布基纳法索",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Burundi",
+      "nameZh": "布隆迪",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "North Korea",
+      "nameZh": "朝鲜",
+      "visaType": "团签"
+    },
+    {
+      "id": "Republic of Equatorial Guinea",
+      "nameZh": "赤道几内亚",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Denmark",
+      "nameZh": "丹麦",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Germany",
+      "nameZh": "德国",
+      "visaType": "申根签"
+    },
+    {
+      "id": "East Timor",
+      "nameZh": "东帝汶",
+      "visaType": "落地签"
+    },
+    {
+      "id": "Togo",
+      "nameZh": "多哥",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Dominican Republic",
+      "nameZh": "多米尼加",
+      "visaType": "贴纸签/有条件免签"
+    },
+    {
+      "id": "Dominica",
+      "nameZh": "多米尼克",
+      "visaType": "免签"
+    },
+    {
+      "id": "Russia",
+      "nameZh": "俄罗斯",
+      "visaType": "免签/电子签"
+    },
+    {
+      "id": "Ecuador",
+      "nameZh": "厄瓜多尔",
+      "visaType": "贴纸签或电子签"
+    },
+    {
+      "id": "Eritrea",
+      "nameZh": "厄立特里亚",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "France",
+      "nameZh": "法国",
+      "visaType": "申根签"
+    },
+    {
+      "id": "French Polynesia",
+      "nameZh": "法属波利尼西亚（大溪地）",
+      "visaType": "贴纸签/有条件免签",
+      "verifiedSources": [
+        {
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000025092900/",
+          "title": "Arrêté du 29 décembre 2011 relatif aux documents et visas exigés pour l'entrée des étrangers sur le territoire de la Polynésie française - Légifrance",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-11-14",
+          "scope": "中国国民免办签证的三种情形：持法国领事机构签发、有效期6个月至5年的多次入境签证；邮轮停靠不超过24小时并持邮轮公司停靠证明；经认可旅行社组织、停留少于15天。其余情形须持适用于法属波利尼西亚的签证。"
+        },
+        {
+          "url": "https://www.france-visas.gouv.fr/en/visa-de-court-sejour",
+          "title": "Short-stay visa - France-Visas",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-11-14",
+          "scope": "申根签证不能进入法国的非欧洲领地，需专门签证；行程同时包含法国本土时需两张签证；持法国领事机构签发、有效期6个月至5年多次入境签证的中国国民可免办。"
+        },
+        {
+          "url": "https://france-visas.gouv.fr/documents/d/france-visas/frais-de-visa-anglais",
+          "title": "Visa fees - France-Visas",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-11-14",
+          "scope": "赴新喀里多尼亚、法属波利尼西亚等海外领地的短期签证费用 9 欧元。"
+        },
+        {
+          "url": "https://www.polynesie-francaise.gouv.fr/Demarches/Accueil-des-etrangers/Conditions-d-entree-des-etrangers-en-Polynesie-francaise/Documents-necessaires-pour-un-court-sejour-inferieur-ou-egal-a-3-mois/Vous-etes-ressortissant-d-un-pays-qui-ne-fait-pas-partie-de-l-Union-europeenne",
+          "title": "Documents nécessaires pour un court séjour (ressortissants hors Union européenne) - Haut-commissariat de la République en Polynésie française",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-11-14",
+          "scope": "短期停留不超过3个月；护照须在预定离境日后至少3个月有效、至少2页空白页、签发未满10年；需资金证明、返程保证和旅行目的证明；签证须适用于法属波利尼西亚。"
+        },
+        {
+          "url": "https://www.polynesie-francaise.gouv.fr/Demarches-administratives/Accueil-des-etrangers/Sejour-en-Polynesie-francaise-pour-les-touristes-chinois",
+          "title": "Séjour en Polynésie française pour les touristes chinois - Haut-commissariat de la République en Polynésie française",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-11-14",
+          "scope": "中国游客经认可旅行社组织、停留不超过14天（含）可免办签证。"
+        }
+      ]
+    },
+    {
+      "id": "Vatican City",
+      "nameZh": "梵蒂冈",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Philippines",
+      "nameZh": "菲律宾",
+      "visaType": "免签"
+    },
+    {
+      "id": "Fiji",
+      "nameZh": "斐济",
+      "visaType": "免签"
+    },
+    {
+      "id": "Finland",
+      "nameZh": "芬兰",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Cabo Verde",
+      "nameZh": "佛得角",
+      "visaType": "免签"
+    },
+    {
+      "id": "Republic of The Gambia",
+      "nameZh": "冈比亚",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Congo-Brazzaville",
+      "nameZh": "刚果（布）",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "DR Congo",
+      "nameZh": "刚果（金）",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Colombia",
+      "nameZh": "哥伦比亚",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Costa Rica",
+      "nameZh": "哥斯达黎加",
+      "visaType": "贴纸签/有条件免签"
+    },
+    {
+      "id": "Grenada",
+      "nameZh": "格林纳达",
+      "visaType": "免签"
+    },
+    {
+      "id": "Georgia",
+      "nameZh": "格鲁吉亚",
+      "visaType": "免签"
+    },
+    {
+      "id": "Cuba",
+      "nameZh": "古巴",
+      "visaType": "免签"
+    },
+    {
+      "id": "Guyana",
+      "nameZh": "圭亚那",
+      "visaType": "贴纸签/预批落地签"
+    },
+    {
+      "id": "Kazakhstan",
+      "nameZh": "哈萨克斯坦",
+      "visaType": "免签"
+    },
+    {
+      "id": "Haiti",
+      "nameZh": "海地",
+      "visaType": "免签/入境旅游费"
+    },
+    {
+      "id": "Korea",
+      "nameZh": "韩国",
+      "visaType": "签证/签证发给确认书"
+    },
+    {
+      "id": "Jeju-do",
+      "nameZh": "韩国-济州岛",
+      "visaType": "免签"
+    },
+    {
+      "id": "Netherlands",
+      "nameZh": "荷兰",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Montenegro",
+      "nameZh": "黑山",
+      "visaType": "贴纸签；符合条件的有效申根等签证可免签短期入境"
+    },
+    {
+      "id": "Honduras",
+      "nameZh": "洪都拉斯",
+      "visaType": "贴纸签/需预审"
+    },
+    {
+      "id": "Kiribati",
+      "nameZh": "基里巴斯",
+      "visaType": "免签"
+    },
+    {
+      "id": "Republic of Djibouti",
+      "nameZh": "吉布提",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Kyrgyzstan",
+      "nameZh": "吉尔吉斯斯坦",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Guinea",
+      "nameZh": "几内亚",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Guinea-Bissau",
+      "nameZh": "几内亚比绍",
+      "visaType": "落地签/电子预申请"
+    },
+    {
+      "id": "Canada",
+      "nameZh": "加拿大",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Ghana",
+      "nameZh": "加纳",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Gabon",
+      "nameZh": "加蓬",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Cambodia",
+      "nameZh": "柬埔寨",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Czechia",
+      "nameZh": "捷克",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Zimbabwe",
+      "nameZh": "津巴布韦",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Cameroon",
+      "nameZh": "喀麦隆",
+      "visaType": "电子签"
+    },
+    {
+      "id": "UAE-Qatar",
+      "nameZh": "卡塔尔",
+      "visaType": "免签/落地签"
+    },
+    {
+      "id": "Union of the Comoros",
+      "nameZh": "科摩罗",
+      "visaType": "落地签"
+    },
+    {
+      "id": "Kosovo",
+      "nameZh": "科索沃",
+      "visaType": "需要签证"
+    },
+    {
+      "id": "Côte d'Ivoire",
+      "nameZh": "科特迪瓦",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Kuwait",
+      "nameZh": "科威特",
+      "visaType": "电子签/担保访问签"
+    },
+    {
+      "id": "Croatia",
+      "nameZh": "克罗地亚",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Kenya",
+      "nameZh": "肯尼亚",
+      "visaType": "电子旅行授权 eTA"
+    },
+    {
+      "id": "Cook Islands",
+      "nameZh": "库克群岛",
+      "visaType": "免签"
+    },
+    {
+      "id": "Latvia",
+      "nameZh": "拉脱维亚",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Lesotho",
+      "nameZh": "莱索托",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Laos",
+      "nameZh": "老挝",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Lebanon",
+      "nameZh": "黎巴嫩",
+      "visaType": "落地签"
+    },
+    {
+      "id": "Lithuania",
+      "nameZh": "立陶宛",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Republic of Liberia",
+      "nameZh": "利比里亚",
+      "visaType": "贴纸签/预批落地签"
+    },
+    {
+      "id": "Libya",
+      "nameZh": "利比亚",
+      "visaType": "电子签/贴纸签"
+    },
+    {
+      "id": "Liechtenstein",
+      "nameZh": "列支敦士登",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Luxembourg",
+      "nameZh": "卢森堡",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Rwanda",
+      "nameZh": "卢旺达",
+      "visaType": "落地签/电子签"
+    },
+    {
+      "id": "Romania",
+      "nameZh": "罗马尼亚",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Madagascar",
+      "nameZh": "马达加斯加",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Maldives",
+      "nameZh": "马尔代夫",
+      "visaType": "免签"
+    },
+    {
+      "id": "Malta",
+      "nameZh": "马耳他",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Malawi",
+      "nameZh": "马拉维",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Malaysia",
+      "nameZh": "马来西亚",
+      "visaType": "免签"
+    },
+    {
+      "id": "Mali",
+      "nameZh": "马里",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Marshall Islands",
+      "nameZh": "马绍尔群岛",
+      "visaType": "贴纸签/入境许可"
+    },
+    {
+      "id": "Mauritius",
+      "nameZh": "毛里求斯",
+      "visaType": "免签"
+    },
+    {
+      "id": "Islamic Republic of Mauritania",
+      "nameZh": "毛里塔尼亚",
+      "visaType": "电子签"
+    },
+    {
+      "id": "USA",
+      "nameZh": "美国",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Guam",
+      "nameZh": "美国-关岛",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Saipan",
+      "nameZh": "美国-塞班岛",
+      "visaType": "免签/电子旅行授权"
+    },
+    {
+      "id": "Mongolia",
+      "nameZh": "蒙古",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Bangladesh",
+      "nameZh": "孟加拉国",
+      "visaType": "落地签"
+    },
+    {
+      "id": "Peru",
+      "nameZh": "秘鲁",
+      "visaType": "贴纸签/有条件免签"
+    },
+    {
+      "id": "Micronesia",
+      "nameZh": "密克罗尼西亚",
+      "visaType": "免签"
+    },
+    {
+      "id": "Myanmar",
+      "nameZh": "缅甸",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Moldova",
+      "nameZh": "摩尔多瓦",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Morocco",
+      "nameZh": "摩洛哥",
+      "visaType": "免签"
+    },
+    {
+      "id": "Monaco",
+      "nameZh": "摩纳哥",
+      "visaType": "申根签",
+      "verifiedSources": [
+        {
+          "url": "https://ambassade-en-france.gouv.mc/en/information-and-services/visiting-monaco",
+          "title": "Visiting Monaco - Embassy of Monaco in France",
+          "sourceClass": "official-embassy",
+          "checkedAt": "2026-11-14",
+          "scope": "非欧洲经济区国民赴摩纳哥须持有效护照和申根签证，签证向入境申根国的使馆申请；摩纳哥不另设手续。"
+        },
+        {
+          "url": "https://france-visas.gouv.fr/documents/d/france-visas/frais-de-visa-anglais",
+          "title": "Visa fees - France-Visas",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-11-14",
+          "scope": "申根短期签证费用 90 欧元，6至12岁 45 欧元，6岁以下免费。"
+        }
+      ]
+    },
+    {
+      "id": "Mozambique",
+      "nameZh": "莫桑比克",
+      "visaType": "免签"
+    },
+    {
+      "id": "Mexico",
+      "nameZh": "墨西哥",
+      "visaType": "贴纸签/有条件免签"
+    },
+    {
+      "id": "Namibia",
+      "nameZh": "纳米比亚",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "South Africa",
+      "nameZh": "南非",
+      "visaType": "电子旅行授权ETA/贴纸签"
+    },
+    {
+      "id": "South Sudan",
+      "nameZh": "南苏丹",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Nauru",
+      "nameZh": "瑙鲁",
+      "visaType": "贴纸签/入境许可"
+    },
+    {
+      "id": "Nicaragua",
+      "nameZh": "尼加拉瓜",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Nepal",
+      "nameZh": "尼泊尔",
+      "visaType": "落地签"
+    },
+    {
+      "id": "Niger",
+      "nameZh": "尼日尔",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Nigeria",
+      "nameZh": "尼日利亚",
+      "visaType": "电子签/贴纸签"
+    },
+    {
+      "id": "Niue",
+      "nameZh": "纽埃",
+      "visaType": "需要签证"
+    },
+    {
+      "id": "Norway",
+      "nameZh": "挪威",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Svalbard",
+      "nameZh": "挪威-斯瓦尔巴",
+      "visaType": "本地免签/申根过境"
+    },
+    {
+      "id": "Palau",
+      "nameZh": "帕劳",
+      "visaType": "落地签"
+    },
+    {
+      "id": "Portugal",
+      "nameZh": "葡萄牙",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Japan",
+      "nameZh": "日本",
+      "visaType": "电子签/贴纸签"
+    },
+    {
+      "id": "Sweden",
+      "nameZh": "瑞典",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Switzerland",
+      "nameZh": "瑞士",
+      "visaType": "申根签"
+    },
+    {
+      "id": "El Salvador",
+      "nameZh": "萨尔瓦多",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Samoa",
+      "nameZh": "萨摩亚",
+      "visaType": "免签"
+    },
+    {
+      "id": "Serbia",
+      "nameZh": "塞尔维亚",
+      "visaType": "免签"
+    },
+    {
+      "id": "Republic of Sierra Leone",
+      "nameZh": "塞拉利昂",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Senegal",
+      "nameZh": "塞内加尔",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Cyprus",
+      "nameZh": "塞浦路斯",
+      "visaType": "贴纸签；符合条件的有效申根等签证可免签短期入境"
+    },
+    {
+      "id": "Seychelles",
+      "nameZh": "塞舌尔",
+      "visaType": "免签/旅行授权"
+    },
+    {
+      "id": "Saudi",
+      "nameZh": "沙特阿拉伯",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Democratic Republic of São Tomé and Príncipe",
+      "nameZh": "圣多美和普林西比",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "St. Kitts and Nevis",
+      "nameZh": "圣基茨和尼维斯",
+      "visaType": "电子旅行授权eTA/免签"
+    },
+    {
+      "id": "Saint Lucia",
+      "nameZh": "圣卢西亚",
+      "visaType": "免签"
+    },
+    {
+      "id": "San Marino",
+      "nameZh": "圣马力诺",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Saint Vincent and the Grenadines",
+      "nameZh": "圣文森特和格林纳丁斯",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Sri Lanka",
+      "nameZh": "斯里兰卡",
+      "visaType": "电子旅行授权ETA"
+    },
+    {
+      "id": "Slovakia",
+      "nameZh": "斯洛伐克",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Slovenia",
+      "nameZh": "斯洛文尼亚",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Eswatini",
+      "nameZh": "斯威士兰",
+      "visaType": "需要签证"
+    },
+    {
+      "id": "Sudan",
+      "nameZh": "苏丹",
+      "visaType": "需要签证"
+    },
+    {
+      "id": "Suriname",
+      "nameZh": "苏里南",
+      "visaType": "免签/入境费"
+    },
+    {
+      "id": "Solomon Islands",
+      "nameZh": "所罗门群岛",
+      "visaType": "免签"
+    },
+    {
+      "id": "Somalia",
+      "nameZh": "索马里",
+      "visaType": "电子旅行授权 eTAS/电子签"
+    },
+    {
+      "id": "Tajikistan",
+      "nameZh": "塔吉克斯坦",
+      "visaType": "电子签/有条件免签"
+    },
+    {
+      "id": "Thailand",
+      "nameZh": "泰国",
+      "visaType": "免签"
+    },
+    {
+      "id": "Tanzania",
+      "nameZh": "坦桑尼亚",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Tonga",
+      "nameZh": "汤加",
+      "visaType": "免签"
+    },
+    {
+      "id": "Trinidad and Tobago",
+      "nameZh": "特立尼达和多巴哥",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Tunisia",
+      "nameZh": "突尼斯",
+      "visaType": "免签"
+    },
+    {
+      "id": "Tuvalu",
+      "nameZh": "图瓦卢",
+      "visaType": "落地签/入境许可"
+    },
+    {
+      "id": "Turkey",
+      "nameZh": "土耳其",
+      "visaType": "免签"
+    },
+    {
+      "id": "Turkmenistan",
+      "nameZh": "土库曼斯坦",
+      "visaType": "贴纸签/凭邀请函落地签"
+    },
+    {
+      "id": "Vanuatu",
+      "nameZh": "瓦努阿图",
+      "visaType": "免签/落地入境许可"
+    },
+    {
+      "id": "Guatemala",
+      "nameZh": "危地马拉",
+      "visaType": "贴纸签/需预审"
+    },
+    {
+      "id": "Venezuela",
+      "nameZh": "委内瑞拉",
+      "visaType": "贴纸签"
+    },
+    {
+      "id": "Brunei",
+      "nameZh": "文莱",
+      "visaType": "免签"
+    },
+    {
+      "id": "Uganda",
+      "nameZh": "乌干达",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Ukraine",
+      "nameZh": "乌克兰",
+      "visaType": "电子签/贴纸签"
+    },
+    {
+      "id": "Uruguay",
+      "nameZh": "乌拉圭",
+      "visaType": "有条件免签"
+    },
+    {
+      "id": "Uzbekistan",
+      "nameZh": "乌兹别克斯坦",
+      "visaType": "免签"
+    },
+    {
+      "id": "Spain",
+      "nameZh": "西班牙",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Western Sahara",
+      "nameZh": "西撒哈拉",
+      "visaType": "免签/特殊地区"
+    },
+    {
+      "id": "Greece",
+      "nameZh": "希腊",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Singapore",
+      "nameZh": "新加坡",
+      "visaType": "免签"
+    },
+    {
+      "id": "New Caledonia",
+      "nameZh": "新喀里多尼亚",
+      "visaType": "贴纸签/有条件免签",
+      "verifiedSources": [
+        {
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759426",
+          "title": "Arrêté du 22 juillet 2011 relatif aux documents et visas exigés pour l'entrée des étrangers sur le territoire de la Nouvelle-Calédonie (Annexe II) - Légifrance",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-11-14",
+          "scope": "短期停留每6个月内最长3个月；中国国民免办签证的三种情形：持法国领事机构签发、有效期6个月至5年的多次入境签证；邮轮停靠不超过24小时并持邮轮公司停靠证明；经认可旅行社组织、停留少于15天。"
+        },
+        {
+          "url": "https://www.france-visas.gouv.fr/en/visa-de-court-sejour",
+          "title": "Short-stay visa - France-Visas",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-11-14",
+          "scope": "申根签证不能进入法国的非欧洲领地，需专门签证；行程同时包含法国本土时需两张签证；持法国领事机构签发、有效期6个月至5年多次入境签证的中国国民可免办。"
+        },
+        {
+          "url": "https://france-visas.gouv.fr/documents/d/france-visas/frais-de-visa-anglais",
+          "title": "Visa fees - France-Visas",
+          "sourceClass": "official-government",
+          "checkedAt": "2026-11-14",
+          "scope": "赴新喀里多尼亚、法属波利尼西亚等海外领地的短期签证费用 9 欧元。"
+        }
+      ]
+    },
+    {
+      "id": "New Zealand",
+      "nameZh": "新西兰",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Hungary",
+      "nameZh": "匈牙利",
+      "visaType": "申根签"
+    },
+    {
+      "id": "Syria",
+      "nameZh": "叙利亚",
+      "visaType": "预批签/落地签"
+    },
+    {
+      "id": "Jamaica",
+      "nameZh": "牙买加",
+      "visaType": "免签"
+    },
+    {
+      "id": "Armenia",
+      "nameZh": "亚美尼亚",
+      "visaType": "免签"
+    },
+    {
+      "id": "Yemen",
+      "nameZh": "也门",
+      "visaType": "贴纸签/入境许可"
+    },
+    {
+      "id": "Iraq",
+      "nameZh": "伊拉克",
+      "visaType": "电子签；也可按口岸规则办理落地签"
+    },
+    {
+      "id": "Iran",
+      "nameZh": "伊朗",
+      "visaType": "免签"
+    },
+    {
+      "id": "Israel",
+      "nameZh": "以色列",
+      "visaType": "电子签或贴纸签"
+    },
+    {
+      "id": "Italy",
+      "nameZh": "意大利",
+      "visaType": "申根签"
+    },
+    {
+      "id": "India",
+      "nameZh": "印度",
+      "visaType": "贴纸签，在线填表后递交"
+    },
+    {
+      "id": "Indonesia",
+      "nameZh": "印度尼西亚",
+      "visaType": "电子落地签或口岸落地签"
+    },
+    {
+      "id": "UK",
+      "nameZh": "英国",
+      "visaType": "贴纸签或电子签证"
+    },
+    {
+      "id": "Jordan",
+      "nameZh": "约旦",
+      "visaType": "落地签/电子签"
+    },
+    {
+      "id": "Vietnam",
+      "nameZh": "越南",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Phu Quoc",
+      "nameZh": "越南-富国岛",
+      "visaType": "免签"
+    },
+    {
+      "id": "Zambia",
+      "nameZh": "赞比亚",
+      "visaType": "免签"
+    },
+    {
+      "id": "Chad",
+      "nameZh": "乍得",
+      "visaType": "电子签"
+    },
+    {
+      "id": "Chile",
+      "nameZh": "智利",
+      "visaType": "贴纸签；符合条件的有效美加签可免签短期入境"
+    },
+    {
+      "id": "Central African Republic",
+      "nameZh": "中非共和国",
+      "visaType": "贴纸签"
+    }
+  ]
+}

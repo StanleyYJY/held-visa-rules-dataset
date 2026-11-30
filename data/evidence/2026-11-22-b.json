@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "description": "Evidence notes checked on 2026-11-22 for Chile and Panama. The destination records did not list these pages as verified sources, so the source is attached to the rows only. The pages were read on the official sites; the quotes were copied verbatim from the same URLs on the same day, without rewording.",
+  "entries": [
+    {
+      "destinationId": "Chile",
+      "url": "https://www.chile.gob.cl/beijing/noticias/visa-de-estados-unidos-o-canada",
+      "title": "Visa de Estados Unidos o Canadá - Chile en el Exterior",
+      "sourceClass": "official-embassy",
+      "checkedAt": "2026-11-22",
+      "reader": "Official page read on 2026-11-22; quotes copied verbatim from the same URL on the same day",
+      "quotes": [
+        "Los nacionales de la R.P China portadora de cualquier visa otorgada por Canadá o EE.UU (todos los tipos de visas otorgadas, excepto la visa C) con al menos 6 meses de vigencia o Green Card. El ingreso a Chile se realiza exento de visado, bajo el estatus de turista por lo que la permanencia máxima son 90 días y sin fines laborales remunerados."
+      ]
+    },
+    {
+      "destinationId": "Panama",
+      "url": "https://www.embassyofpanama.org/frequently-asked-questions",
+      "title": "Frequently Asked Questions — EOP",
+      "sourceClass": "official-embassy",
+      "checkedAt": "2026-11-22",
+      "reader": "Official page read on 2026-11-22; quotes copied verbatim from the same URL on the same day",
+      "pageDate": "Embassy of Panama in the United States; FAQ cites Executive Decree # 521",
+      "quotes": [
+        "Article 1: \"Any person of nationality who requires a visa to enter the Republic of Panama, who has a valid Visa or Residence, duly issued by Canada, the United States of America, the Commonwealth of Australia, the Republic of Korea, the State of Japan, the United Kingdom of Great Britain and Northern Ireland, Republic of Singapore and any of the States that make up the European Union, may enter the national territory \"",
+        "Article 2: The visa granted by the countries mentioned in the previous article must be a multiple entry visa, has been used previously in the territory of the granting State and its validity shall not be less than six (6) months at the time of entering Panamanian territory.",
+        "• Has a valid passport with a minimum of three months validity.",
+        "• You must have used this visa to enter the country. For example, if you have a visa from the United States, you must have entered the United States with that visa in order to qualify for the exemption.",
+        "• Migration Officers are accepting the visa exemption of Executive Decree # 521, if the holder has a valid permanent residence card of the United States.",
+        "• You must also show proof of economic solvency for a minimum of US $ 500.00 upon entering. NOTE: Make sure you have a minimum of three months of validity in your passport and a round trip ticket.",
+        "The maximum amount of time that you can stay in Panama is 30 days."
+      ]
+    }
+  ]
+}

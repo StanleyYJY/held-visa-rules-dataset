@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "description": "Evidence notes checked on 2026-11-23 for New Zealand and Mexico. The destination records did not list these pages as verified sources, so the source is attached to the rows only. Both pages were read on the official sites and the quotes were copied verbatim from them.",
+  "entries": [
+    {
+      "destinationId": "New Zealand",
+      "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/nzeta-application-guide-for-citizens-of-china/",
+      "title": "NZeTA application guide for citizens of China :: Immigration New Zealand",
+      "sourceClass": "official-government",
+      "checkedAt": "2026-11-23",
+      "reader": "Official page read on 2026-11-23; quotes copied verbatim from the page",
+      "quotes": [
+        "An NZeTA allows some travellers to enter New Zealand for up to 3 months without applying for a visa first.",
+        "As the NZeTA is not a visa, it does not guarantee entry into New Zealand.",
+        "You are an Australian permanent resident, or",
+        "You are travelling directly from Australia and hold an eligible Australian temporary visa. Your Australian visa must be valid when you check in to your flight. You are not eligible if you are only transiting through Australia.",
+        "You should apply well before your trip. Processing can take up to 72 hours.",
+        "NZD $17 via the mobile app",
+        "NZD $23 via the website",
+        "IVL fee: NZD $100 per person (paid together with NZeTA)"
+      ]
+    },
+    {
+      "destinationId": "Mexico",
+      "url": "https://www.inm.gob.mx/gobmx/word/index.php/paises-requieren-visa-para-mexico/",
+      "title": "Países y regiones que requieren visa para viajar a México | Instituto Nacional de Migracion",
+      "sourceClass": "official-government",
+      "checkedAt": "2026-11-23",
+      "reader": "Official page read on 2026-11-23; quotes copied verbatim from the page",
+      "pageDate": "1/03/2024 (Instituto Nacional de Migración)",
+      "quotes": [
+        "Los siguientes documentos son una alternativa a la visa mexicana, los cuales el extranjero podrá presentar:",
+        "a) Documento que acredite residencia permanente en Canadá, Estados Unidos de América, Japón, el Reino Unido de la Gran Bretaña e Irlanda del Norte, cualquiera de los países que integran el Espacio Schengen, así como en los países miembros de la Alianza del Pacífico (Chile, Colombia y Perú)",
+        "b) Visa válida y vigente de Canadá, de los Estados Unidos de América, Japón, el Reino Unido de la Gran Bretaña e Irlanda del Norte o cualquiera de los países que integran el Espacio Schengen",
+        "No podrás rebasar los 180 días (a menos de contar con una residencia o trámite migratorio)."
+      ]
+    }
+  ]
+}

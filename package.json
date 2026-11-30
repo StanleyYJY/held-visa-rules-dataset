@@ -1,0 +1,16 @@
+{
+  "name": "held-visa-rules-dataset",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Held-visa entry rules for ordinary Chinese passport holders: a 74-row dataset with official sources, a validator and an unlock-ranking computation.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node src/validate.mjs",
+    "unlock": "node src/unlock.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

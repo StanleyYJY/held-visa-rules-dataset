@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "description": "Evidence notes checked on 2026-11-22 for Cyprus, Peru and the Dominican Republic. The destination records did not yet list these pages as verified sources, so the source is attached to the rows only. Each entry gives the page URL, title, source class, check date, who read it, and verbatim excerpts. The validator matches row sources against these entries on url, title, source class and check date, and checks row numbers and categories against the quotes. Long quotes are abridged: omitted text is marked […] and the kept text is unaltered.",
+  "entries": [
+    {
+      "destinationId": "Cyprus",
+      "url": "https://www.gov.cy/mfa/en/documents/categories-of-persons-and-countries-whose-nationals-do-not-require-a-visa/",
+      "title": "Categories of persons and countries whose nationals do not require a visa - Ministry of Foreign Affairs - Gov.cy",
+      "sourceClass": "official-government",
+      "checkedAt": "2026-11-22",
+      "reader": "Official page read on 2026-11-22; quotes copied verbatim from the page",
+      "pageDate": "Posted 09 June 2024 (Ministry of Foreign Affairs, Republic of Cyprus)",
+      "quotes": [
+        "Holders of valid double or multiple entry Schengen visa […] as well as residence permits issued by Schengen Member States […] are not required to hold a short-stay visa to enter the Republic of Cyprus for a time period that does not exceed 90 days in any 180 day period. […]"
+      ]
+    },
+    {
+      "destinationId": "Peru",
+      "url": "https://www.gob.pe/en/36240-apply-for-a-tourist-visa-to-enter-peru?child=113898",
+      "title": "Apply for a tourist visa to enter Peru - Trámite - Ministerio de Relaciones Exteriores - Plataforma del Estado Peruano",
+      "sourceClass": "official-government",
+      "checkedAt": "2026-11-22",
+      "reader": "Official page read on 2026-11-22; quotes copied verbatim from the page",
+      "pageDate": "Last change 03 September 2026 (Ministerio de Relaciones Exteriores)",
+      "quotes": [
+        "citizens of the People´s Republic of China […] are exempt from the requirement of a temporary tourist visa, as long as they fulfill one of the following conditions: Holders of a visa, with at least six (6) months of validity, for the United States of America, Canada, the United Kingdom of Great Britain and Northern Ireland, Australia or of a state that belongs to the Schengen area. Having a permanent residency in the United States of America, Canada, the United Kingdom of Great Britain and Northern Ireland, Australia or of a state that belongs to the Schengen area. The maximum duration of stay is one hundred eighty (180) days, spent in a continuous visit or in consecutive visits, during the period of one year.",
+        "The maximum period of stay with this visa is up to 183 calendar days"
+      ]
+    },
+    {
+      "destinationId": "Dominican Republic",
+      "url": "https://www.godominicanrepublic.com/travel/entry-requirements/",
+      "title": "Entry Requirements - Dominican Republic Tourism - Official Website",
+      "sourceClass": "official-government",
+      "checkedAt": "2026-11-22",
+      "reader": "Official page read on 2026-11-22; quotes copied verbatim from the page",
+      "pageDate": "Footer: © 2026 Dominican Republic Ministry of Tourism",
+      "quotes": [
+        "Any person, regardless of their nationality, can visit Dominican Republic if they are a legal resident of or, if they have one of the following valid visas in their passport: United States, Canada, United Kingdom or Schengen.",
+        "Passport with a minimum validity of six (6) months."
+      ]
+    }
+  ]
+}

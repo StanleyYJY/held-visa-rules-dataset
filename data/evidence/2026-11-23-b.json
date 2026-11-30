@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "description": "Evidence notes checked on 2026-11-23 for Costa Rica (immigration authority visa page). The destination record did not list this page as a verified source, so the source is attached to the rows only. The page was read on the official site and the quotes were copied verbatim from it. Long quotes are abridged: omitted text is marked […] and the kept text is unaltered.",
+  "entries": [
+    {
+      "destinationId": "Costa Rica",
+      "url": "https://migracion.go.cr/visas/",
+      "title": "Visas - Dirección General de Migración y Extranjería - Costa Rica",
+      "sourceClass": "official-government",
+      "checkedAt": "2026-11-23",
+      "reader": "Official page read on 2026-11-23; quotes copied verbatim from the page",
+      "quotes": [
+        "Los nacionales de los países con requerimientos de visa consular o restringida que cuenten con visas o residencias que permitan múltiples ingresos en cualquier categoría, […] con una vigencia mínima de 1 día natural en Estados Unidos de América y Canadá podrán prescindir de visa para ingresar a Costa Rica. El plazo de 1 día natural debe contarse a partir del día que pretende ingresar a Costa Rica.",
+        "Las visas de los Estados Unidos de América tipo C1, C2 y C3, corresponden a visas de tránsito y no serán aceptadas.",
+        "Los nacionales de los países con requerimiento de visa consular o restringida que cuenten con una residencia en cualquier categoría que permita múltiples ingresos o con una vigencia mínima de 90 días naturales, -excluida la categoría de persona refugiada y/o asilo- en Escocia, Gales, Inglaterra, Irlanda del Norte, Islandia, Noruega, Suiza y los países de la Unión Europea, podrán prescindir de visa consular para ingresar a Costa Rica.",
+        "Podrán prescindir de visa consular o restringida para ingresar a Costa Rica, las personas nacionales de países que la requieran […] cuando cuenten con una visa del Espacio Schengen categoría “C” exclusivamente de entradas múltiples […] o de la categoría “D” también exclusivamente de entradas múltiples […]. En ambos casos la vigencia mínima de la visa podrá ser 01 día natural contado a partir del día que pretende ingresar a Costa Rica.",
+        "Para los nacionales del Tercer y Cuarto Grupo, vigencia obligatoria de 6 meses, 180 DIAS NATURALES.",
+        "Comprobación de solvencia económica, con un mínimo de USD$ 100.00 (cien dólares americanos) por mes o fracción de mes de permanencia autorizada en el país."
+      ]
+    }
+  ]
+}
